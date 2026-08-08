@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# TODO: Configure final production domain before launch, then generate public/sitemap.xml
+# with only the homepage URL and add:
+# Sitemap: https://FINAL-DOMAIN/sitemap.xml
+# Do not publish localhost, example.com, or any invented / placeholder domain.

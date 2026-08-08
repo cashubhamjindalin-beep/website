@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" fill="none">
+  <rect width="640" height="800" fill="#EEF3F6"/>
+  <circle cx="320" cy="290" r="118" fill="#C8D4DD"/>
+  <ellipse cx="320" cy="620" rx="210" ry="180" fill="#0B3A5B"/>
+  <text x="320" y="310" text-anchor="middle" fill="#0B3A5B" font-family="Arial, sans-serif" font-size="64" font-weight="600">RM</text>
+</svg>

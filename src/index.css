@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "./styles/animations.css";
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  color: #171717;
+  background: #ffffff;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#home,
+#financial-control,
+#finance-truths,
+#services,
+#client-experience,
+#how-it-works,
+#contact {
+  scroll-margin-top: 100px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

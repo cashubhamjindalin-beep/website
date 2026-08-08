@@ -1,0 +1,53 @@
+.reveal-base {
+  opacity: 0;
+  transform: var(--reveal-from, translate3d(0, 16px, 0));
+  transition:
+    opacity var(--reveal-duration, 650ms) cubic-bezier(0.22, 1, 0.36, 1),
+    transform var(--reveal-duration, 650ms) cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-base.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.truth-slide,
+.perspective-slide {
+  transition:
+    opacity 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.truth-slide.is-leaving,
+.perspective-slide.is-leaving {
+  opacity: 0;
+  transform: translateX(12px);
+}
+
+.truth-slide.is-active,
+.perspective-slide.is-active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-base,
+  .reveal-base.is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .truth-slide,
+  .truth-slide.is-leaving,
+  .truth-slide.is-active,
+  .perspective-slide,
+  .perspective-slide.is-leaving,
+  .perspective-slide.is-active {
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}
